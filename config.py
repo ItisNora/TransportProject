@@ -1,0 +1,2 @@
+SUPABASE_URL = 'https://dguiajakdriicbzljpqr.supabase.co'
+SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRndWlhamFrZHJpaWNiemxqcHFyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk4MjcxMDIsImV4cCI6MjA3NTQwMzEwMn0.xC_6Pj7uamCWz1K-PZfik3WZOtqrJT3NRJVMS3mB48c'
